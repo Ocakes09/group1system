@@ -1,0 +1,1 @@
+alert("Student Management System Loaded Successfully!");
